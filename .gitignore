@@ -1,0 +1,93 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# Node / Angular
+/tmp
+/out-tsc
+/bazel-out
+/node_modules
+.npm-cache
+.angular/
+.pnpm-store/
+
+# Python
+.venv/
+.uv-cache/
+.pre-commit-cache/
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+
+# Profiling
+chrome-profiler-events*.json
+speed-measure-plugin*.json
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Misc (build / logs)
+/.sass-cache
+/connect.lock
+/coverage
+/logs/
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System
+.DS_Store
+Thumbs.db
+
+# Local TEI embedding model files (large)
+docker/embedding/
+
+# Frontend uses pnpm only (package.json declares packageManager)
+package-lock.json
+
+# Local logs and tool caches
+*.log
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# WorkBuddy assistant workspace (session logs, tool caches, private notes)
+.workbuddy/
+
+# Local Python version pin (developers choose their own, see requires-python)
+.python-version
+
+# Local evaluation output and generated Vite config
+/evals/reports/*.json
+/frontend/vite.config.js
+/frontend/vite.config.d.ts
+
+# Workspace model overrides
+master.key
+defaults.enc
+
+.env.lite
+.lite-backups/
+.lite.lock
+embedding.enc
+usage.sqlite3*
+/release/
